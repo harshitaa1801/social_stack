@@ -1,0 +1,22 @@
+venv
+
+*.pyc
+
+# Logs
+logs/*
+logs/
+*.log
+log/
+
+
+# Docker
+.dockerignore
+
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+.env

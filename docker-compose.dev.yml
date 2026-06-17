@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  web:
+    environment:
+      - DEBUG=True
+    volumes:
+      - .:/app
+    ports:
+      - "8000:8000"
+    
+  celery-worker:
+    environment:
+      - DEBUG=True
+    volumes:
+      - .:/app
+    
+  nginx:
+    environment:
+      - DEBUG=True
+      
